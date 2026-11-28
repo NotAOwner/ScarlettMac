@@ -29,3 +29,4 @@
 0029-Launcher-run-the-title-s-BVH-builder-and-use-its-own.patch
 0030-Lighting-presets.patch
 0031-Show-the-title-s-picture-with-its-UI-blended-on-top.patch
+0032-gpu-a-queue-s-earlier-segments-run-before-its-next-memory-wait.patch
